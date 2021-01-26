@@ -10,3 +10,6 @@
 ## Testing
 * [The writing and reporting of assertions in tests](https://docs.pytest.org/en/stable/assert.html)
 * [Tips and tricks for unit tests \(with Python & Pytest\)](https://medium.com/worldsensing-techblog/tips-and-tricks-for-unit-tests-b35af5ba79b1) - March 5th, 2019
+
+## Automated Testing
+* [PyCrunch](https://pycrunch.com/) - Continuous Test Runner plugin for PyCharm (IntelliJ)
