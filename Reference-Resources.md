@@ -1,6 +1,7 @@
 ## Packages
 * [Python Configuration](https://github.com/tr11/python-configuration) - A Python 3 library to read layered configurations
 * [FlickrAPI - Python](https://github.com/sybrenstuvel/flickrapi/) - A Python 3 wrapper to the Flickr REST API
+* [TinyDB](https://github.com/msiemens/tinydb) - TinyDB is a lightweight document oriented database optimized for your happiness
 
 ## Software Architecture & Patterns
 * [How to Publish a Python Package to PyPI: A Comprehensive Guide](https://nrempel.com/blog/how-publish-python-package-pypi-comprehensive-guide/) - October 13th, 2020
